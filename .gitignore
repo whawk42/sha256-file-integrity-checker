@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Generated log files
+*.log
+
+# Legacy baseline backup
+baseline.txt
+
+# Local VS Code settings
+.vscode/
